@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogIn</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <section class="menu" id="start-menu">
+        <img id="menu-user_img" src="./user-icon.png">
+        <input type="text" class="menu-inputs" id="input-user" placeholder="Username">
+        <br>
+        <input type="password" class="menu-inputs" id="input-pass" placeholder="Password">
+        <div class="start-menu-register">
+            <p>Don't have an account?</p>
+            <p id="register-link">Register</p>
+        </div>
+        <input type="button" id="button-login" value="LOGIN">
+    </section>
+    <form class="menu" id="user-register">
+        <input type="text" class="menu-inputs" id="input-user-name" placeholder="Username" required>
+        <input type="number" class="menu-inputs" id="input-user-age" min="18" max="120" placeholder="Age" required>
+        <input type="email" class="menu-inputs" id="input-user-email" placeholder="E-mail" required>
+        <input type="tel" class="menu-inputs" id="input-user-phone-number" placeholder="Phone" required>
+        <input type="password" class="menu-inputs" id="input-user-password" placeholder="Password" required>
+        <input type="password" class="menu-inputs" id="input-user-password-confirm" placeholder="Confirm Password"
+            required>
+        <br>
+        <button type="button" id="button-register">CREATE ACCOUNT</button>
+    </form>
+    <section id="user-menu">
+        <h1 id="user-menu_name"></h1>
+        <p>Api: JSONPlaceholder</p>
+        <p>Choose the type of HTTP request you want to make</p>
+        <br>
+        <div>
+            <input type="button" class="user-menu_button" id="user-menu_get-btn" value="Get">
+            <input type="button" class="user-menu_button" id="user-menu_post-btn" value="Post">
+        </div>
+        <div id="user-menu_api-results"></div>
+    </section>
+    <script src=" ./logIn.js"></script>
+</body>
+
+</html>

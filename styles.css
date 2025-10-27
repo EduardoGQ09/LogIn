@@ -1,0 +1,132 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: repeating-linear-gradient(to top right, red, orange);
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    /* font-family: Arial, Helvetica, sans-serif; */
+    /* font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; */
+    /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: gray;
+    width: auto;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+#menu-user_img {
+    width: 170px;
+    height: 170px;
+    margin: 20px;
+}
+
+.menu-inputs {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 90%;
+    padding: 5px;
+    margin: 20px;
+    margin-top: 10px;
+    height: 30px;
+    border: gray solid 1px;
+    color: gray;
+    border-radius: 2px;
+    font-size: 25px;
+    outline: none;
+}
+
+#input-pass {
+    margin: 0%;
+}
+
+#button-login {
+    width: 125px;
+    height: auto;
+    border-radius: 5px;
+    font-size: 25px;
+    margin: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 5px;
+    background-color: orangered;
+    outline: none;
+    border: black solid 1px;
+}
+
+#button-login:hover {
+    cursor: pointer;
+    background-color: gray;
+}
+
+.start-menu-register {
+    display: grid;
+    grid-template-rows: auto;
+    grid-template-columns: auto auto;
+    column-gap: 100px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#register-link:hover {
+    cursor: pointer;
+    color: black;
+    scale: (1.1);
+}
+
+#button-register {
+    width: auto;
+    height: auto;
+    border-radius: 5px;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 6px;
+    background-color: orangered;
+    border: black solid 2px;
+}
+
+#button-register:hover {
+    cursor: pointer;
+    background-color: gray;
+}
+
+#user-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: gray;
+    width: auto;
+    height: auto;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.user-menu_button {
+    width: 125px;
+    height: auto;
+    border-radius: 5px;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 5px;
+    background-color: orangered;
+    outline: none;
+    border: black solid 1px;
+}
+
+.user-menu_button:hover {
+    cursor: pointer;
+    background-color: gray;
+}
